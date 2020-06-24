@@ -7,17 +7,18 @@
 
 #####  Każdy plik zawiera wewnątrz skoroszyty, które reperezentują poszczególne projekty.
 #####  Każdy skoroszyt posiada dane umieszczone w 3 kolumnach: 
-* Data
-*  Zadanie 
-*  Czas [h]
- 
+
+>       Data          Zadanie          Czas [h]
+>       2019-02-01     Spotkanie           5
+
 #####  Pliki są umiesczone na dysku wg struktury 
+
 >       <ROK>/<MIESIĄC>/<PLIK.XLS>:
 
 Możliwe są do generowania następujące raporty:
 1. Liczba godzin poświęcona na realizację projektów przez każdego pracownika
 
->       Nazwisjo i imie    godziny  
+>       Nazwisko i imie    godziny  
 >       Kowalski Jan       34     
 
 2. Liczba godzin poświęcona na każdy projekt
@@ -30,9 +31,10 @@ Możliwe są do generowania następujące raporty:
 >       Kowalski Jan.     34         40             60          134
 
 4. Top 10/20 najbardziej czasochlonnych działań
->       Spotkanie    Projekt 1.  46
->       Implementacja Projekt 2. 66
+>       Zadanie           Nazwa projektu        Godziny  [h]
+>       Spotkanie         Projekt 1.               46
+>       Implementacja     Projekt 2.                6
 5. Raport opcjonalny -  Liczba godzin na zadania spełniające określony warunek (np. zawiera spotkanie)
-
->       Spotkanie z klientem.  456`
->       Spotkanie             45`
+>       Zadanie                    Godziny [h]
+>       Spotkanie z klientem.         456`
+>       Spotkanie                      45`
