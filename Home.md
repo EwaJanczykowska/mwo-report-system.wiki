@@ -11,17 +11,27 @@
 *  Zadanie 
 *  Czas [h]
  
-
 #####  Pliki są umiesczone na dysku wg struktury<ROK>/<MIESIĄC>/<PLIK.XLS>:
 
 Możliwe są do generowania następujące raporty:
 1. Liczba godzin poświęcona na realizację projektów przez każdego pracownika
+
+>       Nazwisjo i imie    godziny  
+>       Kowalski Jan       34     
+
 2. Liczba godzin poświęcona na każdy projekt
+
+>       Nazwa projektu   godziny  
+>       Projekt_1          34     
+
 3. Liczba godzin w poszczególnych projektach każego pracownika
+>       Nazwisko i mię    Projekt_1   Projek_2    Projekt_3    SUMA 
+>       Kowalski Jan.     34         40             60          134
+
 4. Top 10/20 najbardziej czasochlonnych działań
-      Spotkanie    Projekt 1.  46
-      Implementacja Projekt 2. 66
+>       Spotkanie    Projekt 1.  46
+>       Implementacja Projekt 2. 66
 5. Raport opcjonalny -  Liczba godzin na zadania spełniające określony warunek (np. zawiera spotkanie)
 
-Spotkanie z klientem.  456
-Spotkanie              45
+>       Spotkanie z klientem.  456`
+>       Spotkanie             45`
