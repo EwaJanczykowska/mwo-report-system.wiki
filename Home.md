@@ -2,7 +2,7 @@
 ***
 # Welcome to the mwo-report-system wiki!
 
-#####  Zadaniem programu jest obsługa raportowania czasu poświęconego na projekty. 
+#####  Zadaniem programu jest obsługa raportowania czasu poświęconego w projektach. 
 #####  Danymi wejściowymi są pliki Excel (xls), które mają nazwę złożoną z nazwiska i imienia dewelopera (np. Kowalski_Jan.xls).
 
 #####  Każdy plik zawiera wewnątrz skoroszyty, które reperezentują poszczególne projekty.
@@ -11,7 +11,8 @@
 *  Zadanie 
 *  Czas [h]
  
-#####  Pliki są umiesczone na dysku wg struktury<ROK>/<MIESIĄC>/<PLIK.XLS>:
+#####  Pliki są umiesczone na dysku wg struktury 
+>       <ROK>/<MIESIĄC>/<PLIK.XLS>:
 
 Możliwe są do generowania następujące raporty:
 1. Liczba godzin poświęcona na realizację projektów przez każdego pracownika
