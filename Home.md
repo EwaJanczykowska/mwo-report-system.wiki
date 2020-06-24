@@ -8,7 +8,7 @@
 #####  Każdy plik zawiera wewnątrz skoroszyty, które reperezentują poszczególne projekty.
 #####  Każdy skoroszyt posiada dane umieszczone w 3 kolumnach: 
 
->       Data          Zadanie          Czas [h]
+>       Data           Zadanie          Czas [h]
 >       2019-02-01     Spotkanie           5
 
 #####  Pliki są umiesczone na dysku wg struktury 
@@ -18,17 +18,17 @@
 Możliwe są do generowania następujące raporty:
 1. Liczba godzin poświęcona na realizację projektów przez każdego pracownika
 
->       Nazwisko i imie    godziny  
->       Kowalski Jan       34     
+>       Nazwisko i imie      Godziny  [h]
+>       Kowalski Jan            34.7     
 
 2. Liczba godzin poświęcona na każdy projekt
 
->       Nazwa projektu   godziny  
+>       Nazwa projektu   Godziny [h]  
 >       Projekt_1          34     
 
 3. Liczba godzin w poszczególnych projektach każego pracownika
->       Nazwisko i mię    Projekt_1   Projek_2    Projekt_3    SUMA 
->       Kowalski Jan.     34         40             60          134
+>       Nazwisko i mię      Projekt_1      Projek_2     Projekt_3      SUMA [h]
+>       Kowalski Jan.          34            40            60           134
 
 4. Top 10/20 najbardziej czasochlonnych działań
 >       Zadanie           Nazwa projektu        Godziny  [h]
