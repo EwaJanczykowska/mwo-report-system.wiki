@@ -35,10 +35,10 @@ Możliwe są do generowania następujące raporty:
 >       Kowalski Jan.          34            40            60           134
 
 4. Top 10/20 najbardziej czasochlonnych działań
->       Zadanie           Nazwa projektu        Godziny  [h]
+>       Zadanie              Godziny  [h]         Nazwa projektu
 >       =======================================================
->       Spotkanie         Projekt 1.               46
->       Implementacja     Projekt 2.                6
+>       Spotkanie               46                Projekt 1. 
+>       Implementacja            6                Projekt 2.                
 5. Raport opcjonalny -  Liczba godzin na zadania spełniające określony warunek (np. zawiera spotkanie)
 >       Zadanie                    Godziny [h]
 >       =============================================
