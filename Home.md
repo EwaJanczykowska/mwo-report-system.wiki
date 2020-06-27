@@ -29,17 +29,17 @@ Możliwe są do generowania następujące raporty:
 >       =============================================
 >       Projekt_1          34     
 
-3. Liczba godzin w poszczególnych projektach każego pracownika
+3. Liczba godzin w poszczególnych projektach dla każego pracownika
 >       Nazwisko i mię      Projekt_1      Projek_2     Projekt_3      SUMA [h]
 >       =======================================================================
 >       Kowalski Jan.          34            40            60           134
 
-4. Top 10/20 najbardziej czasochlonnych działań
+4. Top 10/20 najbardziej czasochlonnych zadań
 >       Zadanie              Godziny  [h]         Nazwa projektu
 >       =======================================================
 >       Spotkanie               46                Projekt 1. 
 >       Implementacja            6                Projekt 2.                
-5. Raport opcjonalny -  Liczba godzin na zadania spełniające określony warunek (np. zawiera spotkanie)
+5. Raport opcjonalny -  Liczba godzin na zadania spełniające określoną frazę (np. zawiera "spotkanie")
 >       Zadanie                    Godziny [h]
 >       =============================================
 >       Spotkanie z klientem.         456`
